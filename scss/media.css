@@ -1,0 +1,233 @@
+@media (max-width: 390px) {
+	h2 {
+		font-size: 30px !important;
+	}
+
+	.header__logo img {
+		width: 107px;
+	}
+
+	.container {
+		max-width: 272px;
+		margin: 0 auto;
+	}
+
+	.header {
+		justify-content: space-between;
+	}
+
+	.header__button {
+		display: none;
+	}
+
+	.navbar {
+		display: none;
+	}
+
+	.menu {
+		display: block;
+	}
+
+	.banner__content {
+		flex-direction: column;
+	}
+
+	.banner__logo {
+		img {
+			width: 227px;
+		}
+	}
+
+	.content__text {
+		font-size: 16px !important;
+	}
+
+	.tobook {
+		max-width: 180px;
+		font-weight: 700 !important;
+		font-size: 19px !important;
+	}
+
+	.banner__content__img img {
+		width: 260px;
+	}
+
+	.about,
+	.offer,
+	.rooms,
+	.feedback,
+	.contacts {
+		margin-top: 60px;
+	}
+
+	.about__content {
+		flex-direction: column;
+		gap: 0;
+	}
+
+	.about__content__desc__title,
+	.offer__content__desc__title,
+	.rooms__content__title,
+	.feedback__content__title,
+	.contacts__content__items__title {
+		margin-bottom: 30px;
+		img {
+			max-width: 60px;
+		}
+	}
+
+	.about__content__desc__text {
+		margin-bottom: 30px;
+	}
+
+	.about__content__img {
+		img {
+			width: 272px;
+		}
+		margin-top: 20px;
+	}
+
+	.offer {
+		margin-top: 60px;
+	}
+
+	.offer__content {
+		margin-top: 100px;
+	}
+
+	.offer__content__offers__grid {
+		max-width: 300px;
+		grid-gap: 20px 40px;
+		grid-template-columns: repeat(2, 1fr);
+		grid-template-rows: repeat(2, 1fr);
+		max-height: fit-content;
+	}
+
+	.offer-item {
+		max-width: 126px;
+	}
+
+	.offer-item img {
+		max-width: 36px;
+	}
+
+	.offer-item-title {
+		font-size: 12px !important;
+	}
+
+	.offer-item-desc {
+		font-size: 10px !important;
+	}
+
+	.rooms__content__price__items {
+		flex-direction: column;
+	}
+
+	.one__room,
+	.two__room {
+		max-width: 272px !important;
+	}
+
+	.rooms__left__img {
+		display: none;
+	}
+
+	.rooms__right__img {
+		display: none;
+	}
+
+	.feedback__content__items {
+		flex-direction: column;
+	}
+
+	.contacts__content {
+		width: 272px;
+		position: static;
+		max-height: 560px;
+	}
+
+	.map {
+		width: 272px;
+		height: 270px;
+		margin-bottom: 30px;
+		iframe {
+			width: 272px;
+			height: 272px;
+		}
+	}
+
+	.contacts__content__items {
+		width: 272px !important;
+		position: static;
+		z-index: 0;
+	}
+
+	.contacts__content__items__title {
+		width: 169px;
+		margin: 0;
+		img {
+			width: 60px;
+		}
+		h2 {
+			font-size: 32px;
+		}
+	}
+
+	.contacts__content__items__adress {
+		max-width: 165px;
+		margin: 15px 0;
+	}
+
+	.viber,
+	.whatsup {
+		width: 40px !important;
+		height: 40px !important;
+		img {
+			width: 21px;
+		}
+	}
+
+	.adress {
+		font-size: 16px !important;
+		margin: 10px 0;
+	}
+
+	.adress-item {
+		font-size: 12px !important;
+	}
+
+	.number {
+		font-size: 20px !important;
+		margin-bottom: 5px;
+	}
+
+	.footer__content {
+		flex-direction: column;
+	}
+
+	.footer__content__navbar {
+		display: none;
+	}
+
+	.footer__content__contacts {
+		margin-top: 30px;
+	}
+
+	.footer__content {
+		text-align: center;
+	}
+
+	.footer__content__swipe-top {
+		display: none;
+	}
+
+	.footer__content__contacts {
+		text-align: center;
+	}
+
+	.social-network {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+}
